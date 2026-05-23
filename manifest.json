@@ -1,6 +1,7 @@
 {
-  "name": "Modern PWA App",
+  "name": "My First PWA",
   "short_name": "PWA",
+  "description": "A modern progressive web app built for fast and smooth experience",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
